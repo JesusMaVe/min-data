@@ -5,9 +5,8 @@ __pycache__/
 .venv/
 venv/
 
-# Datos generados
-data/raw/
-data/clean/
+# Datos generados por los scripts
+data/
 
 # Outputs del análisis
 output/
