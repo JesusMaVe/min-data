@@ -1,0 +1,25 @@
+services:
+  app:
+    build: .
+    volumes:
+      - ./src:/app/src
+      - ./data:/app/data
+      - ./BD_Proyecto:/app/BD_Proyecto
+      - ./output:/app/output
+      - ./reporte:/app/reporte
+    working_dir: /app
+    entrypoint: ["python"]
+    profiles: ["cli"]
+
+  streamlit:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./src:/app/src
+      - ./data:/app/data
+      - ./BD_Proyecto:/app/BD_Proyecto
+      - ./output:/app/output
+    working_dir: /app
+    command: ["streamlit", "run", "src/app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+    profiles: ["dashboard"]

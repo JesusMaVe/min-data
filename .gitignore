@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Datos generados
+data/raw/
+data/clean/
+
+# Outputs del análisis
+output/
+
+# Datos originales (se descargan aparte del INEGI)
+BD_Proyecto/
+DiccionarioEncuesta/
+contexto.md
+hitos.md
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PDF generado (el .md fuente se mantiene)
+reporte/reporte.pdf
